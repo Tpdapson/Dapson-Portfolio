@@ -1,4 +1,3 @@
-import { links } from "@/content/site";
 import { heroFor, imageFor, pairFor, type CaseStudy } from "./types";
 
 const slug = "digitalclan";
@@ -13,8 +12,7 @@ export const digitalclan: CaseStudy = {
   tint: "#fdf7dc",
   hero: heroFor(slug, "261:59669", "DigitalClan website: home page hero, works, testimonials and the giant wordmark"),
   overview: {
-    body: "DigitalClan is an AI-first agency where strategy, design and code come together to help businesses build intelligent systems. I designed their website end to end: a bold, editorial experience across the home, about, case studies and blog pages, in both dark and light mode, with a fully responsive mobile version. The site is now live.",
-    cta: { label: "View website", href: links.digitalclan },
+    body: "DigitalClan is an AI-first agency where strategy, design and code come together to help businesses build intelligent systems. I designed their website end to end: a bold, editorial experience across the home, about, case studies and blog pages, in both dark and light mode, with a fully responsive mobile version.",
     meta: [
       ["Role", "Web Designer"],
       ["Type", "Website · Creative & AI agency"],
@@ -103,9 +101,8 @@ export const digitalclan: CaseStudy = {
       type: "split",
       heading: "The outcome",
       body: [
-        "The new website is live. It gives DigitalClan a confident, distinctive presence that explains their AI-first offer clearly, shows their work at its best and makes it easy for the right clients to get in touch, in dark or light mode, on any screen.",
+        "The new website gives DigitalClan a confident, distinctive presence that explains their AI-first offer clearly, shows their work at its best and makes it easy for the right clients to get in touch, in dark or light mode, on any screen.",
       ],
-      link: { label: "View live website ↗", href: links.digitalclan },
     },
   ],
   // Web design: square image corners, and side-by-side images stack on phones.

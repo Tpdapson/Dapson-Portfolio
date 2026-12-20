@@ -5,8 +5,6 @@ export const links = {
   email: "mailto:petertimmy8@gmail.com",
   resume: "https://drive.google.com/file/d/1TPlpsZznFVeEBBgSKMvoKee7X3ohGdCD/view?usp=drive_link",
   playground: "/playground",
-  digitalclan: "https://digitalclan.co.uk/",
-  spendive: "https://spendive.com/",
   hellomeTravels: "https://hellometravels.com/",
   socials: {
     whatsapp: "https://wa.me/message/O5PQRNUPNQAOE1",
